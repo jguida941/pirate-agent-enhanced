@@ -1,5 +1,7 @@
 # Pirate Intelligent Agent
 
+**Project status: Paused.** Further enhancements and comparative training experiments are on hold until an issue in the internal verification tooling is resolved and the experimental process is validated. The [original training results](docs/RESULTS.md) remain available.
+
 A deep Q-learning pathfinding agent in an 8 × 8 treasure maze, with a frozen baseline for comparison against subsequent correctness and engineering improvements.
 
 An experiment exploring the impact of software correctness on deep reinforcement learning, using a privately developed defect discovery and verification system, with corrections and comparative results published publicly.

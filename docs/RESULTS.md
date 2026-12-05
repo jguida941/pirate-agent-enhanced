@@ -37,7 +37,7 @@ The original training loop stopped after its rolling 32-game win rate reached 10
 
 ## Enhanced implementation (after)
 
-No post-repair training measurements have been collected. This section will record each evaluated implementation revision, its configuration, and links to the corresponding data.
+Comparative training experiments are currently paused until the internal verification issue is resolved and the experimental process is validated. No post-repair training measurements have been collected. This section will record each evaluated implementation revision, its configuration, and links to the corresponding data.
 
 ## Before-and-after comparison
 
