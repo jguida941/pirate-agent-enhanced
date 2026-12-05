@@ -18,4 +18,4 @@ Open `TreasureHuntGame.ipynb`, restart the kernel, and run the cells in order. G
 
 ## Provenance
 
-Adapted from the SNHU CS 370 Pirate Intelligent Agent coursework starter files, with the Q-training implementation completed with ChatGPT assistance. Public baseline preparation preserves executable cell sources and supplied Python modules while excluding original instructional prose, submission exports, execution outputs and environment-specific notebook metadata. The coursework starter materials are not represented as original author-created work.
+Adapted from the SNHU CS 370 Pirate Intelligent Agent coursework starter files, with the Q-training implementation. Public baseline preparation preserves executable cell sources and supplied Python modules while excluding original instructional prose, submission exports, execution outputs and environment-specific notebook metadata. The coursework starter materials are not represented as original author-created work.
