@@ -2,6 +2,14 @@
 
 A deep Q-learning pathfinding agent in an 8 × 8 treasure maze, with a frozen baseline for comparison against subsequent correctness and engineering improvements.
 
+## Maze demonstration
+
+| Maze environment | Example agent traversal |
+| :---: | :---: |
+| <img src="assets/maze-initial.png" alt="8 by 8 treasure maze with black obstacles and the treasure in the bottom-right corner" width="320"> | <img src="assets/maze-traversal.png" alt="Same treasure maze with the cells visited by the agent shaded gray" width="320"> |
+
+Black cells are obstacles, white cells are open spaces, and gray cells indicate visited locations in the traversal. The treasure is in the bottom-right corner. These are cropped notebook screenshots illustrating the agent's behavior, not evidence of an optimal route or a correctness improvement over the baseline.
+
 ## Branches
 
 - `before`: coursework-era implementation, preserved as the baseline.
