@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local notebook and reinforcement learning artifacts
+.DS_Store
+.env.*
+!.env.example
+*.keras
+*.h5
+*.ckpt
+*.ckpt.*
+/checkpoints/
+/runs/
+/tensorboard/
+/TreasureHuntGame*.html
+/*_ProjectTwo*.html
